@@ -53,16 +53,16 @@
             }
         },
         {
-            "id": 58668,
-            "shelfmark": "Fragm. germ. 1",
+            "id": 58669,
+            "shelfmark": "StB-Ink. 1634, Leimabklatsch im vorderen und hinteren Spiegel",
             "old_shelfmarks": [],
             "is_hypothetical": false,
             "collection_of_fragments": "No",
             "urls": [],
             "witness_parts": [
                 {
-                    "id": 60041,
-                    "part_order": 3,
+                    "id": 60042,
+                    "part_order": 4,
                     "lines_are_incomplete": "No",
                     "page_ranges": [],
                     "has_initials": false,
@@ -74,10 +74,11 @@
                 }
             ],
             "repository": {
-                "id": 57812,
-                "name": "Martinus-Bibliothek",
+                "id": 57811,
+                "name": "Gutenberg-Museum",
                 "alternative_names": [],
-                "viaf": "143986272.000000",
+                "viaf": "172753689.000000",
+                "isni": "0000000120970547",
                 "settlement": {
                     "id": 57689,
                     "name": "Mainz",
@@ -125,16 +126,16 @@
             }
         },
         {
-            "id": 58669,
-            "shelfmark": "StB-Ink. 1634, Leimabklatsch im vorderen und hinteren Spiegel",
+            "id": 58668,
+            "shelfmark": "Fragm. germ. 1",
             "old_shelfmarks": [],
             "is_hypothetical": false,
             "collection_of_fragments": "No",
             "urls": [],
             "witness_parts": [
                 {
-                    "id": 60042,
-                    "part_order": 4,
+                    "id": 60041,
+                    "part_order": 3,
                     "lines_are_incomplete": "No",
                     "page_ranges": [],
                     "has_initials": false,
@@ -146,11 +147,10 @@
                 }
             ],
             "repository": {
-                "id": 57811,
-                "name": "Gutenberg-Museum",
+                "id": 57812,
+                "name": "Martinus-Bibliothek",
                 "alternative_names": [],
-                "viaf": "172753689.000000",
-                "isni": "0000000120970547",
+                "viaf": "143986272.000000",
                 "settlement": {
                     "id": 57689,
                     "name": "Mainz",

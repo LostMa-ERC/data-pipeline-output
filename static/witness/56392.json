@@ -13,16 +13,16 @@
     ],
     "manuscripts": [
         {
-            "id": 59345,
-            "shelfmark": "Cgm 193/IV",
+            "id": 59346,
+            "shelfmark": "Nr. 420",
             "old_shelfmarks": [],
             "is_hypothetical": false,
             "collection_of_fragments": "No",
             "urls": [],
             "witness_parts": [
                 {
-                    "id": 60718,
-                    "part_order": 2,
+                    "id": 60719,
+                    "part_order": 3,
                     "lines_are_incomplete": "No",
                     "page_ranges": [],
                     "has_initials": false,
@@ -34,22 +34,17 @@
                 }
             ],
             "repository": {
-                "id": 47347,
-                "name": "Bayerische Staatsbibliothek",
-                "alternative_names": [
-                    "Bayerische Staatsbibliothek (München)",
-                    "Bawarska Biblioteka Państwowa",
-                    "Bayerische Staatsbibliothek München (D-Mbs)"
-                ],
-                "viaf": "129557156.000000",
+                "id": 57828,
+                "name": "Stadtarchiv Retz",
+                "alternative_names": [],
+                "viaf": "311758343.000000",
                 "settlement": {
-                    "id": 47346,
-                    "name": "Munich",
-                    "country": "Germany",
-                    "place_type": "Administrative.City",
-                    "location_mappable": "POINT(11.57549 48.13743)",
-                    "location_certainty": "1. High confidence",
-                    "geonames_id": 2867714
+                    "id": 57707,
+                    "name": "Retz",
+                    "region": "Lower Austria",
+                    "country": "Austria",
+                    "location_mappable": "POINT(15.95485 48.75712)",
+                    "geonames_id": 2767521
                 }
             }
         },
@@ -118,16 +113,16 @@
             }
         },
         {
-            "id": 59346,
-            "shelfmark": "Nr. 420",
+            "id": 59345,
+            "shelfmark": "Cgm 193/IV",
             "old_shelfmarks": [],
             "is_hypothetical": false,
             "collection_of_fragments": "No",
             "urls": [],
             "witness_parts": [
                 {
-                    "id": 60719,
-                    "part_order": 3,
+                    "id": 60718,
+                    "part_order": 2,
                     "lines_are_incomplete": "No",
                     "page_ranges": [],
                     "has_initials": false,
@@ -139,17 +134,22 @@
                 }
             ],
             "repository": {
-                "id": 57828,
-                "name": "Stadtarchiv Retz",
-                "alternative_names": [],
-                "viaf": "311758343.000000",
+                "id": 47347,
+                "name": "Bayerische Staatsbibliothek",
+                "alternative_names": [
+                    "Bayerische Staatsbibliothek (München)",
+                    "Bawarska Biblioteka Państwowa",
+                    "Bayerische Staatsbibliothek München (D-Mbs)"
+                ],
+                "viaf": "129557156.000000",
                 "settlement": {
-                    "id": 57707,
-                    "name": "Retz",
-                    "region": "Lower Austria",
-                    "country": "Austria",
-                    "location_mappable": "POINT(15.95485 48.75712)",
-                    "geonames_id": 2767521
+                    "id": 47346,
+                    "name": "Munich",
+                    "country": "Germany",
+                    "place_type": "Administrative.City",
+                    "location_mappable": "POINT(11.57549 48.13743)",
+                    "location_certainty": "1. High confidence",
+                    "geonames_id": 2867714
                 }
             }
         }
