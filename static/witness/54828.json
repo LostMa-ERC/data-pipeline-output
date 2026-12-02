@@ -13,6 +13,12 @@
         "http://jonas.irht.cnrs.fr/manuscrit/7290",
         "https://arlima.net/no/6035"
     ],
+    "scripta": {
+        "id": 48702,
+        "name": "Est",
+        "description": "Est",
+        "urls": []
+    },
     "manuscripts": [
         {
             "id": 45440,
