@@ -13,16 +13,16 @@
     ],
     "manuscripts": [
         {
-            "id": 59100,
-            "shelfmark": "Cod. HB VII 37 (Beilage)",
+            "id": 59099,
+            "shelfmark": "Cod. fragm. 63",
             "old_shelfmarks": [],
             "is_hypothetical": false,
             "collection_of_fragments": "No",
             "urls": [],
             "witness_parts": [
                 {
-                    "id": 60473,
-                    "part_order": 3,
+                    "id": 60472,
+                    "part_order": 2,
                     "lines_are_incomplete": "No",
                     "page_ranges": [],
                     "has_initials": false,
@@ -49,16 +49,16 @@
             }
         },
         {
-            "id": 59099,
-            "shelfmark": "Cod. fragm. 63",
+            "id": 59100,
+            "shelfmark": "Cod. HB VII 37 (Beilage)",
             "old_shelfmarks": [],
             "is_hypothetical": false,
             "collection_of_fragments": "No",
             "urls": [],
             "witness_parts": [
                 {
-                    "id": 60472,
-                    "part_order": 2,
+                    "id": 60473,
+                    "part_order": 3,
                     "lines_are_incomplete": "No",
                     "page_ranges": [],
                     "has_initials": false,
