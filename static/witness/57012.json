@@ -13,16 +13,16 @@
     ],
     "manuscripts": [
         {
-            "id": 58756,
-            "shelfmark": "Sign. 12 C.7, Vorderer Spiegel",
+            "id": 58757,
+            "shelfmark": "Frg. 58 in 3a.7884 Rara",
             "old_shelfmarks": [],
             "is_hypothetical": false,
             "collection_of_fragments": "No",
             "urls": [],
             "witness_parts": [
                 {
-                    "id": 60129,
-                    "part_order": 2,
+                    "id": 60130,
+                    "part_order": 3,
                     "lines_are_incomplete": "No",
                     "page_ranges": [],
                     "has_initials": false,
@@ -34,20 +34,18 @@
                 }
             ],
             "repository": {
-                "id": 57791,
-                "name": "Franckesche Stiftungen, Archiv",
-                "alternative_names": [
-                    "Archiv der Franckeschen Stiftungen"
-                ],
-                "viaf": "145132982.000000",
-                "isni": "0000000121112683",
+                "id": 57842,
+                "name": "Pfälzische Landesbibliothek Speyer",
+                "alternative_names": [],
+                "viaf": "154257044.000000",
+                "isni": "000000040565314X",
                 "settlement": {
-                    "id": 57669,
-                    "name": "Halle (Saale)",
-                    "region": "Saxony-Anhalt",
+                    "id": 57721,
+                    "name": "Speyer",
+                    "region": "Rhineland-Palatinate",
                     "country": "Germany",
-                    "location_mappable": "POINT(11.97202 51.48298)",
-                    "geonames_id": 6551220
+                    "location_mappable": "POINT(8.43111 49.32083)",
+                    "geonames_id": 2830582
                 }
             }
         },
@@ -89,16 +87,16 @@
             }
         },
         {
-            "id": 58757,
-            "shelfmark": "Frg. 58 in 3a.7884 Rara",
+            "id": 58756,
+            "shelfmark": "Sign. 12 C.7, Vorderer Spiegel",
             "old_shelfmarks": [],
             "is_hypothetical": false,
             "collection_of_fragments": "No",
             "urls": [],
             "witness_parts": [
                 {
-                    "id": 60130,
-                    "part_order": 3,
+                    "id": 60129,
+                    "part_order": 2,
                     "lines_are_incomplete": "No",
                     "page_ranges": [],
                     "has_initials": false,
@@ -110,18 +108,20 @@
                 }
             ],
             "repository": {
-                "id": 57842,
-                "name": "Pfälzische Landesbibliothek Speyer",
-                "alternative_names": [],
-                "viaf": "154257044.000000",
-                "isni": "000000040565314X",
+                "id": 57791,
+                "name": "Franckesche Stiftungen, Archiv",
+                "alternative_names": [
+                    "Archiv der Franckeschen Stiftungen"
+                ],
+                "viaf": "145132982.000000",
+                "isni": "0000000121112683",
                 "settlement": {
-                    "id": 57721,
-                    "name": "Speyer",
-                    "region": "Rhineland-Palatinate",
+                    "id": 57669,
+                    "name": "Halle (Saale)",
+                    "region": "Saxony-Anhalt",
                     "country": "Germany",
-                    "location_mappable": "POINT(8.43111 49.32083)",
-                    "geonames_id": 2830582
+                    "location_mappable": "POINT(11.97202 51.48298)",
+                    "geonames_id": 6551220
                 }
             }
         }
