@@ -27,9 +27,9 @@
                 {
                     "id": 52740,
                     "part_order": 1,
-                    "lines_are_incomplete": "unknown",
+                    "lines_are_incomplete": "No",
                     "page_ranges": [
-                        "? (Antiocha)"
+                        "1r-16v"
                     ],
                     "has_initials": false,
                     "has_rubrication": false,
