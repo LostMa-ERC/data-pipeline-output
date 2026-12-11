@@ -26,10 +26,8 @@
                 {
                     "id": 51298,
                     "part_order": 1,
-                    "lines_are_incomplete": "unknown",
-                    "page_ranges": [
-                        "? (Jaufré)"
-                    ],
+                    "lines_are_incomplete": "Yes",
+                    "page_ranges": [],
                     "has_initials": false,
                     "has_rubrication": false,
                     "has_incomplete_decoration": false,
