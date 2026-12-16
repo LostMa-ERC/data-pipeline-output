@@ -13,18 +13,16 @@
     ],
     "manuscripts": [
         {
-            "id": 58416,
-            "shelfmark": "APECESJ, Abt. 43, Nr. 54 (1)",
-            "old_shelfmarks": [
-                "früher München, Archiv der Deutschen Provinz der Jesuiten, Abt. 0 [AMSI], Nr. XXVIII,2 (1) ; davor irrtüml. Altötting, Provinzialarchiv des Jesuitenordens, ohne Sign."
-            ],
+            "id": 58417,
+            "shelfmark": "Cgs 2",
+            "old_shelfmarks": [],
             "is_hypothetical": false,
             "collection_of_fragments": "No",
             "urls": [],
             "witness_parts": [
                 {
-                    "id": 59789,
-                    "part_order": 2,
+                    "id": 59790,
+                    "part_order": 3,
                     "lines_are_incomplete": "No",
                     "page_ranges": [],
                     "has_initials": false,
@@ -36,18 +34,17 @@
                 }
             ],
             "repository": {
-                "id": 57958,
-                "name": "Jesuiten Zentraleuropäische Provinz Archiv",
+                "id": 57956,
+                "name": "Johannes-Turmair-Gymnasium, Bibliothek",
                 "alternative_names": [],
-                "viaf": "3979164423003320614912.000000",
+                "viaf": "1126174413941008760832.000000",
                 "settlement": {
-                    "id": 47346,
-                    "name": "Munich",
+                    "id": 57728,
+                    "name": "Straubing",
+                    "region": "Bavaria",
                     "country": "Germany",
-                    "place_type": "Administrative.City",
-                    "location_mappable": "POINT(11.57549 48.13743)",
-                    "location_certainty": "1. High confidence",
-                    "geonames_id": 2867714
+                    "location_mappable": "POINT(12.57385 48.88126)",
+                    "geonames_id": 2826099
                 }
             }
         },
@@ -113,16 +110,18 @@
             }
         },
         {
-            "id": 58417,
-            "shelfmark": "Cgs 2",
-            "old_shelfmarks": [],
+            "id": 58416,
+            "shelfmark": "APECESJ, Abt. 43, Nr. 54 (1)",
+            "old_shelfmarks": [
+                "früher München, Archiv der Deutschen Provinz der Jesuiten, Abt. 0 [AMSI], Nr. XXVIII,2 (1) ; davor irrtüml. Altötting, Provinzialarchiv des Jesuitenordens, ohne Sign."
+            ],
             "is_hypothetical": false,
             "collection_of_fragments": "No",
             "urls": [],
             "witness_parts": [
                 {
-                    "id": 59790,
-                    "part_order": 3,
+                    "id": 59789,
+                    "part_order": 2,
                     "lines_are_incomplete": "No",
                     "page_ranges": [],
                     "has_initials": false,
@@ -134,17 +133,18 @@
                 }
             ],
             "repository": {
-                "id": 57956,
-                "name": "Johannes-Turmair-Gymnasium, Bibliothek",
+                "id": 57958,
+                "name": "Jesuiten Zentraleuropäische Provinz Archiv",
                 "alternative_names": [],
-                "viaf": "1126174413941008760832.000000",
+                "viaf": "3979164423003320614912.000000",
                 "settlement": {
-                    "id": 57728,
-                    "name": "Straubing",
-                    "region": "Bavaria",
+                    "id": 47346,
+                    "name": "Munich",
                     "country": "Germany",
-                    "location_mappable": "POINT(12.57385 48.88126)",
-                    "geonames_id": 2826099
+                    "place_type": "Administrative.City",
+                    "location_mappable": "POINT(11.57549 48.13743)",
+                    "location_certainty": "1. High confidence",
+                    "geonames_id": 2867714
                 }
             }
         }
