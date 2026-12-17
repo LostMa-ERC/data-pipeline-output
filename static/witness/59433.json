@@ -57,16 +57,16 @@
             }
         },
         {
-            "id": 58394,
-            "shelfmark": "Fragm. 127 [verbrannt]",
+            "id": 58390,
+            "shelfmark": "4° Cod. ms. 889 (Cim. 34c), Fragm. I",
             "old_shelfmarks": [],
             "is_hypothetical": false,
             "collection_of_fragments": "No",
             "urls": [],
             "witness_parts": [
                 {
-                    "id": 59767,
-                    "part_order": 2,
+                    "id": 59763,
+                    "part_order": 1,
                     "lines_are_incomplete": "No",
                     "page_ranges": [],
                     "has_initials": false,
@@ -97,16 +97,16 @@
             }
         },
         {
-            "id": 58390,
-            "shelfmark": "4° Cod. ms. 889 (Cim. 34c), Fragm. I",
+            "id": 58394,
+            "shelfmark": "Fragm. 127 [verbrannt]",
             "old_shelfmarks": [],
             "is_hypothetical": false,
             "collection_of_fragments": "No",
             "urls": [],
             "witness_parts": [
                 {
-                    "id": 59763,
-                    "part_order": 1,
+                    "id": 59767,
+                    "part_order": 2,
                     "lines_are_incomplete": "No",
                     "page_ranges": [],
                     "has_initials": false,

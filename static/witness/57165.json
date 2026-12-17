@@ -13,16 +13,16 @@
     ],
     "manuscripts": [
         {
-            "id": 58379,
-            "shelfmark": "Cod. Germ. 61",
+            "id": 58378,
+            "shelfmark": "Nr. 5465 [verschollen]",
             "old_shelfmarks": [],
             "is_hypothetical": false,
             "collection_of_fragments": "No",
             "urls": [],
             "witness_parts": [
                 {
-                    "id": 59752,
-                    "part_order": 2,
+                    "id": 59751,
+                    "part_order": 1,
                     "lines_are_incomplete": "No",
                     "page_ranges": [],
                     "has_initials": false,
@@ -34,18 +34,16 @@
                 }
             ],
             "repository": {
-                "id": 47527,
-                "name": "Országos Széchényi Könyvtár",
-                "alternative_names": [
-                    "National Széchényi Library"
-                ],
-                "viaf": "147133105.000000",
+                "id": 57787,
+                "name": "Gymnasialbibliothek Brno",
+                "alternative_names": [],
                 "settlement": {
-                    "id": 43585,
-                    "name": "Budapest",
-                    "country": "Hungary",
-                    "location_mappable": "POINT(19.04045 47.49835)",
-                    "geonames_id": 3054643
+                    "id": 43461,
+                    "name": "Brno",
+                    "region": "South Moravian",
+                    "country": "Czechia",
+                    "location_mappable": "POINT(16.60796 49.19522)",
+                    "geonames_id": 3078610
                 }
             }
         },
@@ -87,16 +85,16 @@
             }
         },
         {
-            "id": 58378,
-            "shelfmark": "Nr. 5465 [verschollen]",
+            "id": 58379,
+            "shelfmark": "Cod. Germ. 61",
             "old_shelfmarks": [],
             "is_hypothetical": false,
             "collection_of_fragments": "No",
             "urls": [],
             "witness_parts": [
                 {
-                    "id": 59751,
-                    "part_order": 1,
+                    "id": 59752,
+                    "part_order": 2,
                     "lines_are_incomplete": "No",
                     "page_ranges": [],
                     "has_initials": false,
@@ -108,16 +106,18 @@
                 }
             ],
             "repository": {
-                "id": 57787,
-                "name": "Gymnasialbibliothek Brno",
-                "alternative_names": [],
+                "id": 47527,
+                "name": "Országos Széchényi Könyvtár",
+                "alternative_names": [
+                    "National Széchényi Library"
+                ],
+                "viaf": "147133105.000000",
                 "settlement": {
-                    "id": 43461,
-                    "name": "Brno",
-                    "region": "South Moravian",
-                    "country": "Czechia",
-                    "location_mappable": "POINT(16.60796 49.19522)",
-                    "geonames_id": 3078610
+                    "id": 43585,
+                    "name": "Budapest",
+                    "country": "Hungary",
+                    "location_mappable": "POINT(19.04045 47.49835)",
+                    "geonames_id": 3054643
                 }
             }
         }
