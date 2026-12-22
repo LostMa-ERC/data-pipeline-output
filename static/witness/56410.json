@@ -13,16 +13,16 @@
     ],
     "manuscripts": [
         {
-            "id": 58417,
-            "shelfmark": "Cgs 2",
+            "id": 58418,
+            "shelfmark": "Rolf Schmidt, Fragm. germ. 1",
             "old_shelfmarks": [],
             "is_hypothetical": false,
             "collection_of_fragments": "No",
             "urls": [],
             "witness_parts": [
                 {
-                    "id": 59790,
-                    "part_order": 3,
+                    "id": 59791,
+                    "part_order": 4,
                     "lines_are_incomplete": "No",
                     "page_ranges": [],
                     "has_initials": false,
@@ -32,21 +32,7 @@
                     "has_pictorial_designs": false,
                     "decoration_is_unknown": false
                 }
-            ],
-            "repository": {
-                "id": 57956,
-                "name": "Johannes-Turmair-Gymnasium, Bibliothek",
-                "alternative_names": [],
-                "viaf": "1126174413941008760832.000000",
-                "settlement": {
-                    "id": 57728,
-                    "name": "Straubing",
-                    "region": "Bavaria",
-                    "country": "Germany",
-                    "location_mappable": "POINT(12.57385 48.88126)",
-                    "geonames_id": 2826099
-                }
-            }
+            ]
         },
         {
             "id": 58414,
@@ -127,16 +113,16 @@
             }
         },
         {
-            "id": 58418,
-            "shelfmark": "Rolf Schmidt, Fragm. germ. 1",
+            "id": 58417,
+            "shelfmark": "Cgs 2",
             "old_shelfmarks": [],
             "is_hypothetical": false,
             "collection_of_fragments": "No",
             "urls": [],
             "witness_parts": [
                 {
-                    "id": 59791,
-                    "part_order": 4,
+                    "id": 59790,
+                    "part_order": 3,
                     "lines_are_incomplete": "No",
                     "page_ranges": [],
                     "has_initials": false,
@@ -146,7 +132,21 @@
                     "has_pictorial_designs": false,
                     "decoration_is_unknown": false
                 }
-            ]
+            ],
+            "repository": {
+                "id": 57956,
+                "name": "Johannes-Turmair-Gymnasium, Bibliothek",
+                "alternative_names": [],
+                "viaf": "1126174413941008760832.000000",
+                "settlement": {
+                    "id": 57728,
+                    "name": "Straubing",
+                    "region": "Bavaria",
+                    "country": "Germany",
+                    "location_mappable": "POINT(12.57385 48.88126)",
+                    "geonames_id": 2826099
+                }
+            }
         }
     ]
 }
